@@ -2,7 +2,7 @@
 
 <em>Most wanted are your opinions and ideas. </em>. Please hit 'Edit Page' if you have something to say.
 
-Help with the code and docs is welcome but you will propbably be more visible if you develop a bundle/module/library for some other framework on your own github area that reuses the cross framework library (will be here soon).
+Help with the code and docs is welcome. You will propbably be most visible if you develop a bundle/module/library for some other framework then Symfony 2 on your own github area.
 
 ## Roadmap (0.2 Milestone)
 See the [issues tab](https://github.com/metaclass-nl/MetaclassAuthenticationGuardBundle/issues) of the AuthenticationGuardBundle
