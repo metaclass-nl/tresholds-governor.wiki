@@ -18,7 +18,7 @@ These are open for discussion, not just about the how and priority but also the 
 - Releasing by long term cookies. On a successfull login a long term cookie could be set and
   stored in the RequestCounts record. (consider adding indexes too, consider checking the token and not register by invalid tokens to prevent db flooding by random tokens, invalid tokens are suspicious - could influence estimation of credibility)
 
-- Fulfilling more OWASP requirements ([discussion](https://github.com/metaclass-nl/MetaclassAuthenticationGuardBundle/wiki/Fulfilling-more-OWASP-requirements)). 
+- Fulfilling more OWASP requirements ([discussion](https://github.com/metaclass-nl/tresholds-governor/wiki/Fulfilling-more-OWASP-requirements)). 
 
 - Look into the [Drupal 7 Login Security module](https://drupal.org/node/595068) to look for ideas and see if its code could be (re)used.
 
