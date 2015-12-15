@@ -22,7 +22,7 @@ These are open for discussion, not just about the how and priority but also the 
 
 - Look into the [Drupal 7 Login Security module](https://drupal.org/node/595068) to look for ideas and see if its code could be (re)used.
 
-- Support the long term blocking of user names. The OWASP Guide suggests a duration of 15-30 minutes if blocking user names at all, but many systems block user accounts after 3 or 5 failed longin attempts for until reactivated explicitly. Currently this bundle allows a long duration to be set, but here is room for improvement:
+- Support the long term blocking. The OWASP Guide suggests a duration of 15-30 minutes if blocking user names at all, but many systems block user accounts after 3 or 5 failed longin attempts for until reactivated explicitly. Other systems, for example fail2ban, doe long term blocking for cecidivist ip addresses. Currently this bundle allows a long duration to be set, but here is room for improvement:
 
    Currently releasing by username is either for all IP addresses (including those that have misbehaved) or only for a specific IP address. This could be extended to other IP addresses that are not blocked by address and do not have more then the limitPerUserName failures for the user name.
 
