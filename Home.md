@@ -4,7 +4,7 @@
 
 Help with the code and docs is welcome. You will propbably be most visible if you develop a bundle/module/library for some other framework then Symfony 2 on your own github area.
 
-## Roadmap (0.2 Milestone)
+## Roadmap (0.3 Milestone)
 See the [issues tab](https://github.com/metaclass-nl/MetaclassAuthenticationGuardBundle/issues) of the AuthenticationGuardBundle
 
 ## Ideas 
